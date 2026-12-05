@@ -1,0 +1,13 @@
+class Solution(object):
+    def firstMatchingIndex(self, s):
+        """
+        :type s: str
+        :rtype: int
+        """
+        n=len(s)
+        for i in range(0,len(s)):
+            if s[i]==s[n-i-1]:
+                return i
+                break
+        return -1
+        
